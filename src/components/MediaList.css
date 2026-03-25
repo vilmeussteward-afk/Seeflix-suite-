@@ -1,0 +1,22 @@
+.media-list {
+  padding: 1.6rem 1rem 2.5rem;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.media-list__title {
+  font-size: clamp(1.35rem, 2vw, 2rem);
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+  text-align: left;
+  color: #e8e8ff;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+  padding-left: 0.7rem;
+}
+
+.media-list__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.05rem;
+}
+
